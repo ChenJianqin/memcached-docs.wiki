@@ -4,8 +4,10 @@ MEMCHOST=旧サーバー; printf "lru_crawler metadump all\n" | nc $MEMCHOST 112
 ```
 
 ■データdumpする
+```
 https://github.com/memcached/memcached/blob/master/scripts/memcached-tool
 memcacheバージョンによって、END返却しない場合あります、なのでlimit指定します
+```
 ```
 perl -w  memcached-tool 旧サーバー:11211 dump (行数-1) > dump.txt
 ```
